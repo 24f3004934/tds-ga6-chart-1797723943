@@ -1,0 +1,8 @@
+import requests
+import json
+
+# Script to fetch chart data and generate report.json
+# Steps:
+# 1. Access the chart page URL provided in the assignment.
+# 2. Extract values for all 12 dates.
+# 3. Format as {"assignment": "YOUR-ID", "values": {...}} and save to report.json.
